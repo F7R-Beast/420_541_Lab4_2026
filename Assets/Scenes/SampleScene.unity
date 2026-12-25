@@ -3052,7 +3052,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   bulletPrefab: {fileID: 7744379041553121089, guid: b8532a02d72ca8c4e8660beddf6b8ad5, type: 3}
   bulletSpawnPoint: {fileID: 782324717}
-  bulletMaxImpulse: 10
+  bulletMaxImpulse: 100
   maxChargeTime: 3
 --- !u!1 &1350182873
 GameObject:
